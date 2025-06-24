@@ -1,1 +1,1 @@
-Welcome to the systems-psychology-webapp wiki!
+Systems psychology main page
